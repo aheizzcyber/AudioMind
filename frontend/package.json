@@ -1,0 +1,36 @@
+{
+  "name": "audiomind",
+  "version": "1.0.0",
+  "private": true,
+  "overrides": {
+    "katex": "$katex"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test:browser": "node ../tests/e2e/health-browser.mjs"
+  },
+  "dependencies": {
+    "antd": "6.7.2",
+    "echarts": "6.1.0",
+    "katex": "0.18.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-markdown": "10.1.0",
+    "react-router-dom": "7.18.7",
+    "rehype-katex": "7.0.1",
+    "remark-gfm": "4.0.1",
+    "remark-math": "6.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "playwright-core": "^1.59.0",
+    "typescript": "~5.9.3",
+    "vite": "^8.0.0"
+  }
+}

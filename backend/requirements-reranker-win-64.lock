@@ -1,0 +1,17 @@
+# AudioMind Phase 05 CPU Reranker additions | CPython 3.12 Windows x64
+# Installed only in the isolated audiomind environment; no CUDA packages.
+torch==2.5.1+cpu
+transformers==4.46.3
+safetensors==0.4.5
+sentencepiece==0.2.0
+huggingface-hub==0.26.2
+tokenizers==0.20.3
+regex==2026.12.2
+PyYAML==6.0.4
+tqdm==4.70.1
+filelock==4.2.4
+fsspec==2026.9.0
+Jinja2==3.1.6
+MarkupSafe==3.0.3
+networkx==3.7
+sympy==1.13.1

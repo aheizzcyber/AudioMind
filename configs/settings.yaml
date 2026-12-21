@@ -1,0 +1,6 @@
+phase: "01"
+retrieval:
+  embedding_dimensions: 1024
+  embedding_truncate: false
+  rrf_k: 60
+  analyzer: chinese
